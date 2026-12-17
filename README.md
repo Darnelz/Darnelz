@@ -22,6 +22,12 @@ Making an app which reduces food waste
 
 
 
+## Challenges
+
+
+40 minute JSON challenge
+
+
 
 ## Certifications
 [Fundamentals of Visualization with Tableau - University of California, Davis](https://coursera.org/share/daf2c9d60f60906d04077db859662151)                                                         
