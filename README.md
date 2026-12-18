@@ -23,9 +23,11 @@ Making an app which reduces food waste
 
 ---
 
-## [Challenges](https://github.com/Darnelz/JSONChallenges)
+### [Challenges](https://github.com/Darnelz/JSONChallenges)
 
 Contains fun tasks and warm ups I do before working on projects 
+
+---
 
 
 
