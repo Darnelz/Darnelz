@@ -21,6 +21,7 @@ This Project is focused on creating and analyzing a data set of games within a s
 Making an app which reduces food waste
 
 
+---
 
 ## [Challenges](https://github.com/Darnelz/JSONChallenges)
 
